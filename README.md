@@ -1,2 +1,3 @@
 # SistemaCrossfit
 Sistema de gerenciamento de um crossfit
+Com alunos, coachs, treinos, tempo de busca, ordenação...
