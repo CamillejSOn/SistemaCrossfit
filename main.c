@@ -31,7 +31,7 @@ void inicializar_arquivos() {
 }
 
 void exibir_menu() {
-    printf("\n--- Menu Principal ---\n");
+    printf("\n Menu Principal \n");
     printf("1. Cadastrar Aluno\n");
     printf("2. Listar Alunos\n");
     printf("3. Buscar Aluno (Tabela Hash)\n");
@@ -55,7 +55,7 @@ void exibir_menu() {
 }
 
 void exibir_menu_busca_avancada() {
-    printf("\n--- Busca Avancada ---\n");
+    printf("\n Busca Avancada \n");
     printf("1. Consultar treinos por tipo\n");
     printf("2. Consultar treinos por data\n");
     printf("3. Consultar alunos por nivel\n");
